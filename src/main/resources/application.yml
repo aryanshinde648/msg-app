@@ -4,15 +4,16 @@ spring:
     profiles:
       active: dev
     datasource:
-      url: jdbc:postgresql://dpg-d2k33k6mcj7s739r5n8g-a.oregon-postgres.render.com:5432/chat_app_0auk
-      username: root
-      password: mTodzaJU7q2B80sDJxxYUIuFg3Hxo5fD
+      url: jdbc:postgresql://dpg-d31r388dl3ps73fhhe4g-a.oregon-postgres.render.com:5432/msg_app
+      username: msg_app_user
+      password: zkyce3nvTLyBDBYJC1q1ABKBPLT6cSOE
       driver-class-name: org.postgresql.Driver
 
     jpa:
       hibernate:
         ddl-auto: update
       show-sql: true
+      database-platform: org.hibernate.dialect.PostgreSQLDialect
 springdoc:
   swagger-ui:
     path: /swagger
